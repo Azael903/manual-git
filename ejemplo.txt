@@ -1,3 +1,4 @@
 "Este es mi primer archivo en git"
 "Primera modificaci¢n en ejemplo.txt" 
 "Segunda l¡nea a¤adida" 
+"Mal commit" 
